@@ -20,11 +20,16 @@ UN System Data Commons.
 - **`get_variable_metadata` silently truncates above ~10 variables per call** — it returns
   `status: None` and an empty map, not an error. Never raise `BATCH` in `probe/screen.py`
   without re-testing.
-- **`get_variable_metadata` REQUIRES `entity_dcids`.** Omit it and the server answers 200 with a
-  completely empty `structuredContent` — no error, no `status`, no `variables` key at all. A
-  caller that trusts the shape reads that as "every variable is missing from the graph".
+- **`get_variable_metadata` REQUIRES `entity_dcids`.** Omitted, the server returns a tool error
+  (`entity_dcids cannot be empty`), and until Dec 2026 `probe/undc.py` threw that error away and
+  handed back `{}` — which reads as "every variable is missing from the graph".
   `probe/launch_diff.py` did exactly this on its first run and reported all twelve crosswalk
   DCIDs as withdrawn, two days before the launch it was written to check.
+- **A failed MCP tool call is a normal result flagged `isError`, reason in `content`.** Never read
+  a missing `structuredContent` as "no data": `undc.Client.call_tool` raises `UNDCError` on
+  `isError`, so catch that. The server also switched from SSE to a plain JSON body after launch
+  (seen Dec 2026); the client accepts both. `search_indicators` takes place **names**
+  ("United States"); a DCID there is an error.
 - **Re-run `probe/launch_diff.py` whenever the platform might have moved**, and
   `--set-baseline` only when the new state has been read and accepted. `UNDC_ENDPOINT` /
   `UNDC_REST` override the host without a code edit. `--self-test` proves the diff still
@@ -146,6 +151,10 @@ UN System Data Commons.
   - `scope.py` + `scope_eval.json`: is an indicator something a city could report?
     (embedding classifier, precision 0.83 at recall 1.00 — `python3 probe/scope.py --eval`)
   - `bootstrap.py`: generate a grading worksheet for any city in `cities/registry.json`.
+  - `wcc.py` + `wcc_grades.json`: comparability pilot over the outside *What cities count* grid
+    (39 cities × 5 measures). The script extracts, measures and joins; the grades are hand-written
+    drafts with a `basis` per cell. A Socrata `viewType: href` entry is a link, not a table: its
+    row date means nothing.
   - `validate_crosswalk.py`: check the crosswalk against comparability spec v0.1.
 - `cities/` — the multi-city registry, per-city worksheets and denominators
 - `portals/` — the constructed inventory of city open data portals and its analysis

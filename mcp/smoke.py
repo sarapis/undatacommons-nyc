@@ -126,7 +126,7 @@ def demo_checks():
 def main():
     out = rpc([
         {"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {}},
-        call(2, "benchmark", {"indicator": "pm25", "year": "2019"}),
+        call(2, "benchmark", {"indicator": "pm25", "year": "2023"}),
         call(3, "benchmark", {"indicator": "poverty"}),
         call(4, "world_position", {"indicator": "road-deaths", "year": "2021"}),
         call(5, "world_position", {"indicator": "municipal-waste", "year": "2019"}),
@@ -134,14 +134,19 @@ def main():
         call(7, "framework_coverage", {"concept": "election voting turnout"}),
         call(8, "reportable_gaps", {"theme": "waste", "limit": 5}),
         call(9, "data_quality", {"dcid": "VC_SNS_WALN_DRK"}),
+        call(10, "world_position", {"indicator": "pm25", "year": "2023"}),
     ])
     checks = []
     sc = lambda i: out[i]["result"]["structuredContent"]  # noqa: E731
 
     checks.append(("7 tools exposed", len(out[1]["result"]["tools"]) == 7))
     b = sc(2)
-    checks.append(("pm25 2019 NYC 6.6", round(b["nyc"]["value"], 1) == 6.6))
-    checks.append(("pm25 2019 comparator 7.57", round(b["comparator"]["value"], 2) == 7.57))
+    # The demo card moved from 2019 to 2023 on 7 Dec 2026, after the UN revised the series in
+    # every year (2019 comparator 7.57 -> 7.664). See docs/artifacts/drift-review-2026-12-07.md.
+    checks.append(("pm25 2023 NYC 6.66", round(b["nyc"]["value"], 2) == 6.66))
+    checks.append(("pm25 2023 comparator 10.08", round(b["comparator"]["value"], 2) == 10.08))
+    pw = sc(10)
+    checks.append(("pm25 2023 rank 14 of 188", (pw["rank"], pw["of"]) == (14, 188)))
     checks.append(("poverty refused", sc(3).get("refused") is True))
     r = sc(4)
     checks.append(("road deaths rank 18 of 196", (r["rank"], r["of"]) == (18, 196)))

@@ -12,3 +12,6 @@ probe/cache/smell-raw.json
 probe/cache/municipal-catalogs.json
 probe/cache/corpus-all.json
 probe/cache/corpus-all-state.json
+
+# A cached copy of an outside author's grid; probe/wcc.py extract re-fetches it
+probe/cache/wcc-grid.json

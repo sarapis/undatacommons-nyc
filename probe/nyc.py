@@ -7,6 +7,7 @@ but fine for probe volumes. Set SOCRATA_APP_TOKEN in the environment to raise it
 import json
 import os
 import ssl
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -27,19 +28,31 @@ def _ctx():
         return ssl.create_default_context()
 
 
+# NYC Open Data answers a busy moment with 502/503/504 ("Service unavailable") and the
+# same query succeeds seconds later. Seen Dec 2026 failing one of mcp/smoke.py's nine
+# calls on every run, a different one each time. Only gateway errors are retried: a 4xx
+# means the query itself is wrong and repeating it would only hide that.
+RETRY_CODES = {502, 503, 504}
+RETRY_WAITS = (2, 5, 10)
+
+
 def _get(url, params, timeout=90):
     qs = urllib.parse.urlencode(params)
     req = urllib.request.Request(f"{url}?{qs}")
     token = os.environ.get("SOCRATA_APP_TOKEN")
     if token:
         req.add_header("X-App-Token", token)
-    try:
-        with urllib.request.urlopen(req, timeout=timeout, context=_ctx()) as r:
-            return json.loads(r.read().decode())
-    except urllib.error.HTTPError as exc:
-        raise NYCError(f"HTTP {exc.code}: {exc.read()[:250]!r}") from exc
-    except urllib.error.URLError as exc:
-        raise NYCError(str(exc.reason)) from exc
+    for attempt, wait in enumerate((0,) + RETRY_WAITS):
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout, context=_ctx()) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError as exc:
+            if exc.code in RETRY_CODES and attempt < len(RETRY_WAITS):
+                continue
+            raise NYCError(f"HTTP {exc.code}: {exc.read()[:250]!r}") from exc
+        except urllib.error.URLError as exc:
+            raise NYCError(str(exc.reason)) from exc
 
 
 def metadata(dataset_id):

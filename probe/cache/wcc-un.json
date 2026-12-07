@@ -1,0 +1,917 @@
+{
+ "traffic_crashes": {
+  "Argentina": {
+   "status": "ok",
+   "place": "country/ARG",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 8.8,
+   "sources": []
+  },
+  "Australia": {
+   "status": "ok",
+   "place": "country/AUS",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 4.5,
+   "sources": []
+  },
+  "Austria": {
+   "status": "ok",
+   "place": "country/AUT",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 4.6,
+   "sources": []
+  },
+  "Brazil": {
+   "status": "ok",
+   "place": "country/BRA",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 15.7,
+   "sources": []
+  },
+  "Canada": {
+   "status": "ok",
+   "place": "country/CAN",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 4.7,
+   "sources": []
+  },
+  "China": {
+   "status": "ok",
+   "place": "country/CHN",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 17.4,
+   "sources": []
+  },
+  "China (Hong Kong SAR)": {
+   "status": "no observations",
+   "place": "country/HKG"
+  },
+  "Finland": {
+   "status": "ok",
+   "place": "country/FIN",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 4.2,
+   "sources": []
+  },
+  "France": {
+   "status": "ok",
+   "place": "country/FRA",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 4.7,
+   "sources": []
+  },
+  "Germany": {
+   "status": "ok",
+   "place": "country/DEU",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 3.3,
+   "sources": []
+  },
+  "Italy": {
+   "status": "ok",
+   "place": "country/ITA",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 5,
+   "sources": []
+  },
+  "Japan": {
+   "status": "ok",
+   "place": "country/JPN",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 2.7,
+   "sources": []
+  },
+  "Kenya": {
+   "status": "ok",
+   "place": "country/KEN",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 28.2,
+   "sources": []
+  },
+  "Netherlands": {
+   "status": "ok",
+   "place": "country/NLD",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 3.4,
+   "sources": []
+  },
+  "Singapore": {
+   "status": "ok",
+   "place": "country/SGP",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 1.9,
+   "sources": []
+  },
+  "South Africa": {
+   "status": "ok",
+   "place": "country/ZAF",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 24.5,
+   "sources": []
+  },
+  "South Korea": {
+   "status": "ok",
+   "place": "country/KOR",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 6.9,
+   "sources": []
+  },
+  "Spain": {
+   "status": "ok",
+   "place": "country/ESP",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 3.5,
+   "sources": []
+  },
+  "Taiwan": {
+   "status": "no observations",
+   "place": "country/TWN"
+  },
+  "United Kingdom": {
+   "status": "ok",
+   "place": "country/GBR",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 2.4,
+   "sources": []
+  },
+  "United States": {
+   "status": "ok",
+   "place": "country/USA",
+   "n": 1,
+   "first": "2021",
+   "latest": "2021",
+   "value": 14.2,
+   "sources": []
+  }
+ },
+ "crime_incidents": {
+  "Argentina": {
+   "status": "ok",
+   "place": "country/ARG",
+   "n": 24,
+   "first": "2001",
+   "latest": "2024",
+   "value": 3.94,
+   "sources": []
+  },
+  "Australia": {
+   "status": "ok",
+   "place": "country/AUS",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.94,
+   "sources": []
+  },
+  "Austria": {
+   "status": "ok",
+   "place": "country/AUT",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.99,
+   "sources": []
+  },
+  "Brazil": {
+   "status": "ok",
+   "place": "country/BRA",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 18.69,
+   "sources": []
+  },
+  "Canada": {
+   "status": "ok",
+   "place": "country/CAN",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 1.98,
+   "sources": []
+  },
+  "China": {
+   "status": "ok",
+   "place": "country/CHN",
+   "n": 19,
+   "first": "2002",
+   "latest": "2020",
+   "value": 0.5,
+   "sources": []
+  },
+  "China (Hong Kong SAR)": {
+   "status": "ok",
+   "place": "country/HKG",
+   "n": 24,
+   "first": "2000",
+   "latest": "2023",
+   "value": 0.38,
+   "sources": []
+  },
+  "Finland": {
+   "status": "ok",
+   "place": "country/FIN",
+   "n": 24,
+   "first": "2000",
+   "latest": "2023",
+   "value": 0.93,
+   "sources": []
+  },
+  "France": {
+   "status": "ok",
+   "place": "country/FRA",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 1.33,
+   "sources": []
+  },
+  "Germany": {
+   "status": "ok",
+   "place": "country/DEU",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.92,
+   "sources": []
+  },
+  "Italy": {
+   "status": "ok",
+   "place": "country/ITA",
+   "n": 23,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.55,
+   "sources": []
+  },
+  "Japan": {
+   "status": "ok",
+   "place": "country/JPN",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.23,
+   "sources": []
+  },
+  "Kenya": {
+   "status": "ok",
+   "place": "country/KEN",
+   "n": 20,
+   "first": "2004",
+   "latest": "2024",
+   "value": 4.65,
+   "sources": []
+  },
+  "Netherlands": {
+   "status": "ok",
+   "place": "country/NLD",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.66,
+   "sources": []
+  },
+  "Singapore": {
+   "status": "ok",
+   "place": "country/SGP",
+   "n": 24,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.17,
+   "sources": []
+  },
+  "South Africa": {
+   "status": "ok",
+   "place": "country/ZAF",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 39.72,
+   "sources": []
+  },
+  "South Korea": {
+   "status": "ok",
+   "place": "country/KOR",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.49,
+   "sources": []
+  },
+  "Spain": {
+   "status": "ok",
+   "place": "country/ESP",
+   "n": 25,
+   "first": "2000",
+   "latest": "2024",
+   "value": 0.73,
+   "sources": []
+  },
+  "Taiwan": {
+   "status": "no observations",
+   "place": "country/TWN"
+  },
+  "United Kingdom": {
+   "status": "ok",
+   "place": "country/GBR",
+   "n": 21,
+   "first": "2000",
+   "latest": "2020",
+   "value": 1,
+   "sources": []
+  },
+  "United States": {
+   "status": "ok",
+   "place": "country/USA",
+   "n": 21,
+   "first": "2000",
+   "latest": "2023",
+   "value": 5.76,
+   "sources": []
+  }
+ },
+ "air_quality": {
+  "Argentina": {
+   "status": "ok",
+   "place": "country/ARG",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 12.50727,
+   "sources": []
+  },
+  "Australia": {
+   "status": "ok",
+   "place": "country/AUS",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 6.33131,
+   "sources": []
+  },
+  "Austria": {
+   "status": "ok",
+   "place": "country/AUT",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 10.43491,
+   "sources": []
+  },
+  "Brazil": {
+   "status": "ok",
+   "place": "country/BRA",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 23.02651,
+   "sources": []
+  },
+  "Canada": {
+   "status": "ok",
+   "place": "country/CAN",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 9.24371,
+   "sources": []
+  },
+  "China": {
+   "status": "ok",
+   "place": "country/CHN",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 32.43838,
+   "sources": []
+  },
+  "China (Hong Kong SAR)": {
+   "status": "no observations",
+   "place": "country/HKG"
+  },
+  "Finland": {
+   "status": "ok",
+   "place": "country/FIN",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 4.98441,
+   "sources": []
+  },
+  "France": {
+   "status": "ok",
+   "place": "country/FRA",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 9.87518,
+   "sources": []
+  },
+  "Germany": {
+   "status": "ok",
+   "place": "country/DEU",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 9.42815,
+   "sources": []
+  },
+  "Italy": {
+   "status": "ok",
+   "place": "country/ITA",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 14.87993,
+   "sources": []
+  },
+  "Japan": {
+   "status": "ok",
+   "place": "country/JPN",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 8.66452,
+   "sources": []
+  },
+  "Kenya": {
+   "status": "ok",
+   "place": "country/KEN",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 17.45516,
+   "sources": []
+  },
+  "Netherlands": {
+   "status": "ok",
+   "place": "country/NLD",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 9.25189,
+   "sources": []
+  },
+  "Singapore": {
+   "status": "ok",
+   "place": "country/SGP",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 11.8434,
+   "sources": []
+  },
+  "South Africa": {
+   "status": "ok",
+   "place": "country/ZAF",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 25.59411,
+   "sources": []
+  },
+  "South Korea": {
+   "status": "ok",
+   "place": "country/KOR",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 19.26469,
+   "sources": []
+  },
+  "Spain": {
+   "status": "ok",
+   "place": "country/ESP",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 8.53581,
+   "sources": []
+  },
+  "Taiwan": {
+   "status": "no observations",
+   "place": "country/TWN"
+  },
+  "United Kingdom": {
+   "status": "ok",
+   "place": "country/GBR",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 8.29951,
+   "sources": []
+  },
+  "United States": {
+   "status": "ok",
+   "place": "country/USA",
+   "n": 14,
+   "first": "2010",
+   "latest": "2023",
+   "value": 10.08257,
+   "sources": []
+  }
+ },
+ "births": {
+  "Argentina": {
+   "status": "ok",
+   "place": "country/ARG",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 25.8,
+   "sources": []
+  },
+  "Australia": {
+   "status": "ok",
+   "place": "country/AUS",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 6.7,
+   "sources": []
+  },
+  "Austria": {
+   "status": "ok",
+   "place": "country/AUT",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 3.9,
+   "sources": []
+  },
+  "Brazil": {
+   "status": "ok",
+   "place": "country/BRA",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 40.2,
+   "sources": []
+  },
+  "Canada": {
+   "status": "ok",
+   "place": "country/CAN",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 4.5,
+   "sources": []
+  },
+  "China": {
+   "status": "ok",
+   "place": "country/CHN",
+   "n": 19,
+   "first": "2001",
+   "latest": "2020",
+   "value": 6.1,
+   "sources": []
+  },
+  "China (Hong Kong SAR)": {
+   "status": "ok",
+   "place": "country/HKG",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 1.1,
+   "sources": []
+  },
+  "Finland": {
+   "status": "ok",
+   "place": "country/FIN",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 3.3,
+   "sources": []
+  },
+  "France": {
+   "status": "ok",
+   "place": "country/FRA",
+   "n": 24,
+   "first": "2000",
+   "latest": "2023",
+   "value": 3.5,
+   "sources": []
+  },
+  "Germany": {
+   "status": "ok",
+   "place": "country/DEU",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 5.9,
+   "sources": []
+  },
+  "Italy": {
+   "status": "ok",
+   "place": "country/ITA",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 2.8,
+   "sources": []
+  },
+  "Japan": {
+   "status": "ok",
+   "place": "country/JPN",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 1.7,
+   "sources": []
+  },
+  "Kenya": {
+   "status": "ok",
+   "place": "country/KEN",
+   "n": 15,
+   "first": "2001",
+   "latest": "2023",
+   "value": 45.8,
+   "sources": []
+  },
+  "Netherlands": {
+   "status": "ok",
+   "place": "country/NLD",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 2.1,
+   "sources": []
+  },
+  "Singapore": {
+   "status": "ok",
+   "place": "country/SGP",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 1.9,
+   "sources": []
+  },
+  "South Africa": {
+   "status": "ok",
+   "place": "country/ZAF",
+   "n": 13,
+   "first": "2002",
+   "latest": "2022",
+   "value": 40.1,
+   "sources": []
+  },
+  "South Korea": {
+   "status": "ok",
+   "place": "country/KOR",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 0.4,
+   "sources": []
+  },
+  "Spain": {
+   "status": "ok",
+   "place": "country/ESP",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 4.6,
+   "sources": []
+  },
+  "Taiwan": {
+   "status": "no observations",
+   "place": "country/TWN"
+  },
+  "United Kingdom": {
+   "status": "ok",
+   "place": "country/GBR",
+   "n": 23,
+   "first": "2000",
+   "latest": "2022",
+   "value": 8.6,
+   "sources": []
+  },
+  "United States": {
+   "status": "ok",
+   "place": "country/USA",
+   "n": 18,
+   "first": "2000",
+   "latest": "2022",
+   "value": 13.5,
+   "sources": []
+  }
+ },
+ "deaths": {
+  "Argentina": {
+   "status": "ok",
+   "place": "country/ARG",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 13.4,
+   "sources": []
+  },
+  "Australia": {
+   "status": "ok",
+   "place": "country/AUS",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 8.3,
+   "sources": []
+  },
+  "Austria": {
+   "status": "ok",
+   "place": "country/AUT",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 9.9,
+   "sources": []
+  },
+  "Brazil": {
+   "status": "ok",
+   "place": "country/BRA",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 14.5,
+   "sources": []
+  },
+  "Canada": {
+   "status": "ok",
+   "place": "country/CAN",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 9.7,
+   "sources": []
+  },
+  "China": {
+   "status": "ok",
+   "place": "country/CHN",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 15.9,
+   "sources": []
+  },
+  "China (Hong Kong SAR)": {
+   "status": "no observations",
+   "place": "country/HKG"
+  },
+  "Finland": {
+   "status": "ok",
+   "place": "country/FIN",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 9.6,
+   "sources": []
+  },
+  "France": {
+   "status": "ok",
+   "place": "country/FRA",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 10.2,
+   "sources": []
+  },
+  "Germany": {
+   "status": "ok",
+   "place": "country/DEU",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 11.6,
+   "sources": []
+  },
+  "Italy": {
+   "status": "ok",
+   "place": "country/ITA",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 9.1,
+   "sources": []
+  },
+  "Japan": {
+   "status": "ok",
+   "place": "country/JPN",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 8,
+   "sources": []
+  },
+  "Kenya": {
+   "status": "ok",
+   "place": "country/KEN",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 18,
+   "sources": []
+  },
+  "Netherlands": {
+   "status": "ok",
+   "place": "country/NLD",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 9.9,
+   "sources": []
+  },
+  "Singapore": {
+   "status": "ok",
+   "place": "country/SGP",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 10.3,
+   "sources": []
+  },
+  "South Africa": {
+   "status": "ok",
+   "place": "country/ZAF",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 22.7,
+   "sources": []
+  },
+  "South Korea": {
+   "status": "ok",
+   "place": "country/KOR",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 6.9,
+   "sources": []
+  },
+  "Spain": {
+   "status": "ok",
+   "place": "country/ESP",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 9.3,
+   "sources": []
+  },
+  "Taiwan": {
+   "status": "no observations",
+   "place": "country/TWN"
+  },
+  "United Kingdom": {
+   "status": "ok",
+   "place": "country/GBR",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 11,
+   "sources": []
+  },
+  "United States": {
+   "status": "ok",
+   "place": "country/USA",
+   "n": 7,
+   "first": "2000",
+   "latest": "2021",
+   "value": 13.7,
+   "sources": []
+  }
+ }
+}

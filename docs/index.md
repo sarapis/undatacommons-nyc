@@ -6,19 +6,25 @@ title: Project briefing
 
 # UN Data Commons × NYC — project briefing
 
-**Last updated: 2026-09-22** · Team: Devin, Henry, Olivia · [Repo](https://github.com/sarapis/undatacommons-nyc)
+**Last updated: 2026-12-07** · Team: Devin, Henry, Olivia · [Repo](https://github.com/sarapis/undatacommons-nyc)
 
 ## The demo
 
 **[Twelve Pairs, Three Charts](https://sarapis.github.io/undatacommons-nyc/demo/benchmarks.html)** — three comparisons that hold with
 provenance and grade on every card, then the eight that fail and why. Each card also places NYC
-among **every reporting country** in 2019. Public, no sign-in.
+among **every reporting country** in a single year. Public, no sign-in.
 
-The headline finding: NYC ranks **#5 of 186** on city air quality, **#18 of 196** on road deaths
+The headline finding: NYC ranks **#14 of 188** on city air quality (2023), **#18 of 196** on road deaths
 (four times safer than the US), and **#85 of 137** on homicide. A fifth card covers municipal
 waste — an indicator the **US does not report at all**, where the caveat reverses the reading.
 Against the US, NYC's homicide trend reads as a success story; against the world it sits in the
 bottom half. Same number, different comparator, opposite conclusion.
+
+**The air-quality card moved to 2023 on 7 Dec 2026.** The UN revised its PM2.5-in-cities series
+in every year and added 2020–2023, which took NYC's 2019 rank from #5 of 186 to #8 of 188. Rather
+than re-state a revised past year, the card now shows the newest: NYC **6.66 µg/m³** against
+**10.08** for US cities, the widest gap in the series. See the
+[drift review](https://sarapis.github.io/undatacommons-nyc/artifacts/drift-review-2026-12-07).
 
 ## Beyond NYC
 
@@ -142,6 +148,16 @@ publishes. Three carry a single year, so they support a level and not a trend.
 
 All 39 were re-checked against the country observations: **not one has a United States datapoint**,
 so the six-country screening proxy and the data agree completely.
+
+## Comparability across other people's city grids
+
+**[Comparability pilot over *What cities count*](https://sarapis.github.io/undatacommons-nyc/artifacts/wcc-pilot-latest)** —
+an outside, hand-checked grid of 84 measures across 43 cities, graded for five measures (road
+deaths, homicide, PM2.5, births, deaths by cause) against one UN-anchored comparison series each.
+His standard (detail and timeliness) and comparability turn out to be different axes: every
+full-standard crash and crime file can produce a comparable figure, but only 2 of 18 birth files and
+1 of 7 death files can, while 37 below-standard crash and crime cells can. Grades are **drafts by
+Claude, unreviewed**; 53 cells are marked needs-check. `python3 probe/wcc.py build` regenerates it.
 
 ## The inverse crosswalk
 

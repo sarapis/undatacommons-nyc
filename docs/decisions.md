@@ -7,6 +7,25 @@ title: Decision log
 
 Newest first. Record the *why*, not just the what — this is what makes a past choice reviewable.
 
+## 2026-12-07 — Grade other people's city grids against one series per measure, not city against city
+
+The comparability pilot over *What cities count* needed a city-to-city grade, and the spec only
+defines a local-to-UN one. Grading every pair of cities would be 741 judgments per measure for 39
+cities and would still not say what either figure means. Instead each measure is anchored to **one
+comparison series with a UN counterpart**, and each city is graded against that series. Two cities
+graded DIRECT or PROXY against the same series can share an axis, with their stated differences;
+that is one judgment per city per measure, and every city also gets its country's UN value (tier 3)
+for free.
+
+The cost is that a series chosen for its UN anchor is not always the one cities would choose. Births
+is the clear case: the anchor is SDG 3.7.2, the adolescent birth rate, which needs the mother's age,
+so 28 of 39 cities grade CONTEXT even though a crude birth rate would be comparable for most of them.
+That is recorded as a finding about the framework, not hidden by switching series.
+
+Grades stay **hand-written** (`probe/wcc_grades.json`), with a `basis` field — checked,
+from-his-notes, convention, needs-check — because the spec forbids computed grades, and a draft
+grade with its uncertainty stated is reviewable where a confident one is not.
+
 ## 2026-09-17 — "City-scoped" and "a place can hold a value" are different questions
 
 `probe/scope.py` judges whether an indicator is something a city could report, and it is good at

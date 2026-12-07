@@ -89,6 +89,15 @@ class Client:
 
     @staticmethod
     def _parse_sse(body, method):
+        # Streamable HTTP lets the server answer with either an SSE stream or a single
+        # JSON body. It answered SSE through Sep 2026 and plain JSON by Dec 2026; a
+        # parser that only reads `data:` lines reports every call as an empty response.
+        stripped = body.lstrip()
+        if stripped.startswith("{"):
+            frame = json.loads(stripped)
+            if "error" in frame:
+                raise UNDCError(f"{method} -> {frame['error']}")
+            return frame.get("result", {})
         for line in body.splitlines():
             if not line.startswith("data: "):
                 continue
@@ -100,6 +109,11 @@ class Client:
 
     def call_tool(self, name, arguments):
         result = self._rpc("tools/call", {"name": name, "arguments": arguments})
+        # A failed tool call is a normal result flagged isError, with the reason in
+        # `content` and no structuredContent. Returning {} for it reads as "no data".
+        if result.get("isError"):
+            text = " ".join(c.get("text", "") for c in result.get("content", []))
+            raise UNDCError(f"{name} -> {text[:300]}")
         return result.get("structuredContent", {})
 
     # --- the three tools the probe needs ---------------------------------

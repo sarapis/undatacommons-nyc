@@ -1,0 +1,72 @@
+{
+ "nyc": {
+  "population": 8478072,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 51000 / state 36"
+ },
+ "chicago": {
+  "population": 2721326,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 14000 / state 17"
+ },
+ "los_angeles": {
+  "population": 3878718,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 44000 / state 06"
+ },
+ "san_francisco": {
+  "population": 827526,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 67000 / state 06"
+ },
+ "seattle": {
+  "population": 780992,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 63000 / state 53"
+ },
+ "boston": {
+  "population": 673822,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 07000 / state 25"
+ },
+ "washington_dc": {
+  "population": 702250,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 50000 / state 11"
+ },
+ "philadelphia": {
+  "population": 1573916,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 60000 / state 42"
+ },
+ "dallas": {
+  "population": 1326093,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 19000 / state 48"
+ },
+ "houston": {
+  "population": 2387910,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 35000 / state 48"
+ },
+ "miami": {
+  "population": 487006,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 45000 / state 12"
+ },
+ "atlanta": {
+  "population": 520066,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 04000 / state 13"
+ },
+ "phoenix": {
+  "population": 1673122,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 55000 / state 04"
+ },
+ "detroit": {
+  "population": 645702,
+  "year": 2024,
+  "source": "Census ACS 1-year B01003_001E, place 22000 / state 26"
+ }
+}
