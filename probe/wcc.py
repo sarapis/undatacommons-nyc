@@ -26,6 +26,7 @@ import pathlib
 import re
 import ssl
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -161,13 +162,19 @@ def un():
             if not pts:
                 out[m][country] = {"status": "no observations", "place": place}
                 continue
+            # sourceMetadata is ONE dict per response, as every other probe reads it
+            # (launch_diff.py, mcp/server.py). Looping over it yields its keys and loses the source.
+            src = res.get("sourceMetadata") or {}
+            if not isinstance(src, dict):
+                raise SystemExit(f"{m}/{country}: sourceMetadata is a {type(src).__name__}, expected a dict")
             out[m][country] = {
                 "status": "ok", "place": place, "n": len(pts),
                 "first": pts[0][0], "latest": pts[-1][0], "value": pts[-1][1],
-                "sources": [s.get("provenanceUrl") or s.get("importName")
-                            for s in (res.get("sourceMetadata") or res.get("sources") or [])
-                            if isinstance(s, dict)][:2],
+                "provenance": src.get("provenanceUrl"), "import": src.get("importName"),
+                "unit": src.get("unit"),
             }
+            if not out[m][country]["provenance"]:
+                print(f"  WARNING {m}/{country}: no provenanceUrl in sourceMetadata")
             print(f"  {m:16} {country:24} {out[m][country].get('latest')} {out[m][country].get('value')}")
     _save("wcc-un.json", out)
 
@@ -206,8 +213,21 @@ def _ckan(url):
     base = f"{p.scheme}://{p.netloc}"
     prefix = p.path[: p.path.index("/dataset/")]
     api = f"{base}{prefix}/api/3/action/package_show?id={urllib.parse.quote(m.group(1))}"
-    pkg = json.loads(_get(api))["result"]
-    res_dates = [r.get("last_modified") or r.get("created") for r in pkg.get("resources", [])]
+    # "/dataset/" is in Opendatasoft, data.taipei and other portals' paths too: only an answer
+    # shaped like CKAN's ({"success": true, "result": {...}}) counts as CKAN.
+    try:
+        body = json.loads(_get(api))
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            return {"error": "not a CKAN or Socrata portal (no package_show)", "kind": "unrecognised"}
+        raise
+    except json.JSONDecodeError:
+        return {"error": "not a CKAN or Socrata portal (package_show is not JSON)", "kind": "unrecognised"}
+    pkg = body.get("result") if isinstance(body, dict) and body.get("success") else None
+    if not isinstance(pkg, dict):
+        return {"error": "not a CKAN or Socrata portal (package_show answer is not CKAN's)", "kind": "unrecognised"}
+    res_dates = [r.get("last_modified") or r.get("created") for r in pkg.get("resources") or []
+                 if isinstance(r, dict)]
     res_dates = sorted(d for d in res_dates if d)
     return {
         "platform": "ckan",
@@ -303,6 +323,8 @@ def build():
         full = [r for r in mr if r["his_grade"] == "full"]
         summary[m] = {
             "cities": len(mr),
+            # NO-SOURCE means his cited dataset cannot produce the series, not that he found none.
+            "cities_with_dataset": sum(bool(r["url"] or r["dataset"]) for r in mr),
             "by_grade": {g: sum(r["grade"] == g for r in mr) for g in GRADE_ORDER},
             "chartable": sum(r["grade"] in CHARTABLE for r in mr),
             "chartable_checked": sum(r["grade"] in CHARTABLE and r["basis"] == "checked" for r in mr),
@@ -344,7 +366,7 @@ def render_md(out, graded):
     L.append("| Measure | Comparison series | Cities with a dataset he found | Chartable (DIRECT or PROXY) | of which checked | Of his full-standard cities, chartable | Below his standard but chartable | Still to check |")
     L.append("|---|---|---|---|---|---|---|---|")
     for m, s in out["summary"].items():
-        have = s["cities"] - s["by_grade"]["NO-SOURCE"]
+        have = s["cities_with_dataset"]
         L.append(f"| {m} | {MEASURES[m]['series']} | {have} of {s['cities']} | {s['chartable']} | "
                  f"{s['chartable_checked']} | {s['his_full_chartable']} of {s['his_full']} | "
                  f"{s['his_not_full_chartable']} | {s['needs_check']} |")
@@ -371,7 +393,10 @@ def render_md(out, graded):
             if meas.get("data_updated"):
                 upd = f"{meas['data_updated']} ({meas['platform']}; metadata {meas.get('metadata_updated')})"
             elif meas.get("error"):
-                upd = "not measured (API refused)"
+                why = ("platform not recognised" if meas.get("kind") == "unrecognised"
+                       else "portal API error")
+                upd = (f"his record: {r['his_updated']} (not measured: {why})" if r["his_updated"]
+                       else f"not measured: {why}")
             else:
                 upd = f"his record: {r['his_updated']}" if r["his_updated"] else "—"
             p = r["population"]

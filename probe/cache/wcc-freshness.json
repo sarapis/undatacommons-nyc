@@ -1,8 +1,8 @@
 {
  "nyc/traffic_crashes": {
   "platform": "socrata",
-  "data_updated": "2026-12-05",
-  "metadata_updated": "2026-12-05"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "nyc/crime_incidents": {
   "platform": "socrata",
@@ -11,23 +11,23 @@
  },
  "nyc/deaths": {
   "platform": "socrata",
-  "data_updated": "2026-01-27",
+  "data_updated": "2026-12-14",
   "metadata_updated": "2026-01-27"
  },
  "chicago/traffic_crashes": {
   "platform": "socrata",
-  "data_updated": "2026-12-07",
+  "data_updated": "2026-12-14",
   "metadata_updated": "2026-05-20"
  },
  "chicago/crime_incidents": {
   "platform": "socrata",
-  "data_updated": "2026-12-07",
+  "data_updated": "2026-12-14",
   "metadata_updated": "2026-09-08"
  },
  "chicago/air_quality": {
   "platform": "socrata",
-  "data_updated": "2026-12-04",
-  "metadata_updated": "2026-12-03"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "chicago/births": {
   "platform": "socrata",
@@ -36,8 +36,8 @@
  },
  "chicago/deaths": {
   "platform": "socrata",
-  "data_updated": "2026-12-07",
-  "metadata_updated": "2026-12-07"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "los_angeles/traffic_crashes": {
   "platform": "socrata",
@@ -46,7 +46,7 @@
  },
  "los_angeles/crime_incidents": {
   "platform": "socrata",
-  "data_updated": "2026-11-24",
+  "data_updated": "2026-12-08",
   "metadata_updated": "2026-08-18"
  },
  "los_angeles/births": {
@@ -61,13 +61,13 @@
  },
  "san_francisco/traffic_crashes": {
   "platform": "socrata",
-  "data_updated": "2026-11-24",
-  "metadata_updated": "2026-11-24"
+  "data_updated": "2026-12-10",
+  "metadata_updated": "2026-12-10"
  },
  "san_francisco/crime_incidents": {
   "platform": "socrata",
-  "data_updated": "2026-12-06",
-  "metadata_updated": "2026-12-06"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "san_francisco/births": {
   "platform": "ckan",
@@ -85,23 +85,23 @@
  },
  "seattle/crime_incidents": {
   "platform": "socrata",
-  "data_updated": "2026-12-07",
-  "metadata_updated": "2026-12-07"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "boston/traffic_crashes": {
   "platform": "ckan",
-  "data_updated": "2026-12-07",
-  "metadata_updated": "2026-12-07"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "boston/crime_incidents": {
   "platform": "ckan",
-  "data_updated": "2026-12-06",
-  "metadata_updated": "2026-12-06"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "dallas/crime_incidents": {
   "platform": "socrata",
-  "data_updated": "2026-12-07",
-  "metadata_updated": "2026-12-07"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "phoenix/crime_incidents": {
   "platform": "ckan",
@@ -114,7 +114,8 @@
   "metadata_updated": "2026-02-18"
  },
  "toronto/deaths": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "buenos_aires/traffic_crashes": {
   "platform": "ckan",
@@ -124,12 +125,10 @@
  "buenos_aires/crime_incidents": {
   "platform": "ckan",
   "data_updated": "2026-06-08",
-  "metadata_updated": "2026-11-25"
+  "metadata_updated": "2026-12-09"
  },
  "buenos_aires/air_quality": {
-  "platform": "ckan",
-  "data_updated": "2026-01-07",
-  "metadata_updated": "2026-12-04"
+  "error": "URLError: <urlopen error [Errno 54] Connection reset by peer>"
  },
  "london/traffic_crashes": {
   "platform": "ckan",
@@ -157,13 +156,16 @@
   "metadata_updated": "2020-07-27"
  },
  "paris/traffic_crashes": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "paris/air_quality": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "paris/births": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "amsterdam/traffic_crashes": {
   "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -190,8 +192,8 @@
  },
  "madrid/traffic_crashes": {
   "platform": "ckan",
-  "data_updated": "2026-11-05",
-  "metadata_updated": "2026-11-05"
+  "data_updated": "2026-12-14",
+  "metadata_updated": "2026-12-14"
  },
  "madrid/crime_incidents": {
   "platform": "ckan",
@@ -200,8 +202,8 @@
  },
  "madrid/air_quality": {
   "platform": "ckan",
-  "data_updated": "2026-12-06",
-  "metadata_updated": "2026-12-06"
+  "data_updated": "2026-12-13",
+  "metadata_updated": "2026-12-13"
  },
  "madrid/births": {
   "platform": "ckan",
@@ -225,8 +227,8 @@
  },
  "milan/air_quality": {
   "platform": "ckan",
-  "data_updated": "2026-12-05",
-  "metadata_updated": "2026-12-05"
+  "data_updated": "2026-12-12",
+  "metadata_updated": "2026-12-12"
  },
  "milan/births": {
   "platform": "ckan",
@@ -239,10 +241,12 @@
   "metadata_updated": "2026-05-08"
  },
  "essen/births": {
-  "error": "AttributeError: 'list' object has no attribute 'get'"
+  "error": "not a CKAN or Socrata portal (package_show answer is not CKAN's)",
+  "kind": "unrecognised"
  },
  "essen/deaths": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "helsinki/traffic_crashes": {
   "error": "HTTPError: HTTP Error 403: Forbidden"
@@ -279,19 +283,24 @@
   "metadata_updated": "2026-11-13"
  },
  "taipei/traffic_crashes": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "taipei/crime_incidents": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "taipei/air_quality": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "taipei/births": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "taipei/deaths": {
-  "error": "HTTPError: HTTP Error 404: Not Found"
+  "error": "not a CKAN or Socrata portal (no package_show)",
+  "kind": "unrecognised"
  },
  "tokyo/traffic_crashes": {
   "platform": "ckan",
