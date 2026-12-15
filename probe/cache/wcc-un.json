@@ -7,7 +7,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 8.8,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Australia": {
    "status": "ok",
@@ -16,7 +18,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 4.5,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Austria": {
    "status": "ok",
@@ -25,7 +29,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 4.6,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Brazil": {
    "status": "ok",
@@ -34,7 +40,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 15.7,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Canada": {
    "status": "ok",
@@ -43,7 +51,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 4.7,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "China": {
    "status": "ok",
@@ -52,7 +62,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 17.4,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "China (Hong Kong SAR)": {
    "status": "no observations",
@@ -65,7 +77,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 4.2,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "France": {
    "status": "ok",
@@ -74,7 +88,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 4.7,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Germany": {
    "status": "ok",
@@ -83,7 +99,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 3.3,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Italy": {
    "status": "ok",
@@ -92,7 +110,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 5,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Japan": {
    "status": "ok",
@@ -101,7 +121,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 2.7,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Kenya": {
    "status": "ok",
@@ -110,7 +132,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 28.2,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Netherlands": {
    "status": "ok",
@@ -119,7 +143,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 3.4,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Singapore": {
    "status": "ok",
@@ -128,7 +154,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 1.9,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "South Africa": {
    "status": "ok",
@@ -137,7 +165,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 24.5,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "South Korea": {
    "status": "ok",
@@ -146,7 +176,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 6.9,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Spain": {
    "status": "ok",
@@ -155,7 +187,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 3.5,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Taiwan": {
    "status": "no observations",
@@ -168,7 +202,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 2.4,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "United States": {
    "status": "ok",
@@ -177,7 +213,9 @@
    "first": "2021",
    "latest": "2021",
    "value": 14.2,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   }
  },
  "crime_incidents": {
@@ -188,7 +226,9 @@
    "first": "2001",
    "latest": "2024",
    "value": 3.94,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Australia": {
    "status": "ok",
@@ -197,7 +237,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.94,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Austria": {
    "status": "ok",
@@ -206,7 +248,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.99,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Brazil": {
    "status": "ok",
@@ -215,7 +259,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 18.69,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Canada": {
    "status": "ok",
@@ -224,7 +270,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 1.98,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "China": {
    "status": "ok",
@@ -233,7 +281,9 @@
    "first": "2002",
    "latest": "2020",
    "value": 0.5,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "China (Hong Kong SAR)": {
    "status": "ok",
@@ -242,7 +292,9 @@
    "first": "2000",
    "latest": "2023",
    "value": 0.38,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Finland": {
    "status": "ok",
@@ -251,7 +303,9 @@
    "first": "2000",
    "latest": "2023",
    "value": 0.93,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "France": {
    "status": "ok",
@@ -260,7 +314,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 1.33,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Germany": {
    "status": "ok",
@@ -269,7 +325,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.92,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Italy": {
    "status": "ok",
@@ -278,7 +336,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.55,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Japan": {
    "status": "ok",
@@ -287,7 +347,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.23,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Kenya": {
    "status": "ok",
@@ -296,7 +358,9 @@
    "first": "2004",
    "latest": "2024",
    "value": 4.65,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Netherlands": {
    "status": "ok",
@@ -305,7 +369,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.66,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Singapore": {
    "status": "ok",
@@ -314,7 +380,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.17,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "South Africa": {
    "status": "ok",
@@ -323,7 +391,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 39.72,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "South Korea": {
    "status": "ok",
@@ -332,7 +402,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.49,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Spain": {
    "status": "ok",
@@ -341,7 +413,9 @@
    "first": "2000",
    "latest": "2024",
    "value": 0.73,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "Taiwan": {
    "status": "no observations",
@@ -354,7 +428,9 @@
    "first": "2000",
    "latest": "2020",
    "value": 1,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   },
   "United States": {
    "status": "ok",
@@ -363,7 +439,9 @@
    "first": "2000",
    "latest": "2023",
    "value": 5.76,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_PER_100000_COUNT_POP"
   }
  },
  "air_quality": {
@@ -374,7 +452,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 12.50727,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Australia": {
    "status": "ok",
@@ -383,7 +463,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 6.33131,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Austria": {
    "status": "ok",
@@ -392,7 +474,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 10.43491,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Brazil": {
    "status": "ok",
@@ -401,7 +485,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 23.02651,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Canada": {
    "status": "ok",
@@ -410,7 +496,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 9.24371,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "China": {
    "status": "ok",
@@ -419,7 +507,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 32.43838,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "China (Hong Kong SAR)": {
    "status": "no observations",
@@ -432,7 +522,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 4.98441,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "France": {
    "status": "ok",
@@ -441,7 +533,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 9.87518,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Germany": {
    "status": "ok",
@@ -450,7 +544,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 9.42815,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Italy": {
    "status": "ok",
@@ -459,7 +555,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 14.87993,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Japan": {
    "status": "ok",
@@ -468,7 +566,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 8.66452,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Kenya": {
    "status": "ok",
@@ -477,7 +577,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 17.45516,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Netherlands": {
    "status": "ok",
@@ -486,7 +588,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 9.25189,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Singapore": {
    "status": "ok",
@@ -495,7 +599,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 11.8434,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "South Africa": {
    "status": "ok",
@@ -504,7 +610,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 25.59411,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "South Korea": {
    "status": "ok",
@@ -513,7 +621,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 19.26469,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Spain": {
    "status": "ok",
@@ -522,7 +632,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 8.53581,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "Taiwan": {
    "status": "no observations",
@@ -535,7 +647,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 8.29951,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   },
   "United States": {
    "status": "ok",
@@ -544,7 +658,9 @@
    "first": "2010",
    "latest": "2023",
    "value": 10.08257,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_WEIGHT_MICROGR_PER_VOL_M3"
   }
  },
  "births": {
@@ -555,7 +671,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 25.8,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Australia": {
    "status": "ok",
@@ -564,7 +682,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 6.7,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Austria": {
    "status": "ok",
@@ -573,7 +693,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 3.9,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Brazil": {
    "status": "ok",
@@ -582,7 +704,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 40.2,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Canada": {
    "status": "ok",
@@ -591,7 +715,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 4.5,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "China": {
    "status": "ok",
@@ -600,7 +726,9 @@
    "first": "2001",
    "latest": "2020",
    "value": 6.1,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "China (Hong Kong SAR)": {
    "status": "ok",
@@ -609,7 +737,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 1.1,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Finland": {
    "status": "ok",
@@ -618,7 +748,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 3.3,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "France": {
    "status": "ok",
@@ -627,7 +759,9 @@
    "first": "2000",
    "latest": "2023",
    "value": 3.5,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Germany": {
    "status": "ok",
@@ -636,7 +770,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 5.9,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Italy": {
    "status": "ok",
@@ -645,7 +781,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 2.8,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Japan": {
    "status": "ok",
@@ -654,7 +792,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 1.7,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Kenya": {
    "status": "ok",
@@ -663,7 +803,9 @@
    "first": "2001",
    "latest": "2023",
    "value": 45.8,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Netherlands": {
    "status": "ok",
@@ -672,7 +814,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 2.1,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Singapore": {
    "status": "ok",
@@ -681,7 +825,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 1.9,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "South Africa": {
    "status": "ok",
@@ -690,7 +836,9 @@
    "first": "2002",
    "latest": "2022",
    "value": 40.1,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "South Korea": {
    "status": "ok",
@@ -699,7 +847,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 0.4,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Spain": {
    "status": "ok",
@@ -708,7 +858,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 4.6,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "Taiwan": {
    "status": "no observations",
@@ -721,7 +873,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 8.6,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   },
   "United States": {
    "status": "ok",
@@ -730,7 +884,9 @@
    "first": "2000",
    "latest": "2022",
    "value": 13.5,
-   "sources": []
+   "provenance": "https://data.unicef.org/",
+   "import": null,
+   "unit": "undata/UNIT_MEASURE-RATIO_COUNT_BIRTHS_PER_1000_COUNT_POP_F"
   }
  },
  "deaths": {
@@ -741,7 +897,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 13.4,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Australia": {
    "status": "ok",
@@ -750,7 +908,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 8.3,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Austria": {
    "status": "ok",
@@ -759,7 +919,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 9.9,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Brazil": {
    "status": "ok",
@@ -768,7 +930,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 14.5,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Canada": {
    "status": "ok",
@@ -777,7 +941,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 9.7,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "China": {
    "status": "ok",
@@ -786,7 +952,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 15.9,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "China (Hong Kong SAR)": {
    "status": "no observations",
@@ -799,7 +967,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 9.6,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "France": {
    "status": "ok",
@@ -808,7 +978,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 10.2,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Germany": {
    "status": "ok",
@@ -817,7 +989,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 11.6,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Italy": {
    "status": "ok",
@@ -826,7 +1000,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 9.1,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Japan": {
    "status": "ok",
@@ -835,7 +1011,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 8,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Kenya": {
    "status": "ok",
@@ -844,7 +1022,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 18,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Netherlands": {
    "status": "ok",
@@ -853,7 +1033,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 9.9,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Singapore": {
    "status": "ok",
@@ -862,7 +1044,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 10.3,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "South Africa": {
    "status": "ok",
@@ -871,7 +1055,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 22.7,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "South Korea": {
    "status": "ok",
@@ -880,7 +1066,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 6.9,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Spain": {
    "status": "ok",
@@ -889,7 +1077,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 9.3,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "Taiwan": {
    "status": "no observations",
@@ -902,7 +1092,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 11,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   },
   "United States": {
    "status": "ok",
@@ -911,7 +1103,9 @@
    "first": "2000",
    "latest": "2021",
    "value": 13.7,
-   "sources": []
+   "provenance": "https://unstats.un.org/sdgs/dataportal",
+   "import": null,
+   "unit": "Percent"
   }
  }
 }
